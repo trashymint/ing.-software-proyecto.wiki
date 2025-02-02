@@ -1,18 +1,18 @@
 # (Nombre del grupo) - (nombre del proyecto)
 ## Integrantes
-- Diego Alejandro Herrera Rincon
+# - Diego Alejandro Herrera Rincon
 (foto)
 (biografía)
 (rol)
 (responsabilidades)
 
-- Diego Viera Herrera
+# - Diego Viera Herrera
 (foto)
 (biografía)
 (rol)
 (responsabilidades)
 
-- Nicolas Villaraga Ortiz
+# - Nicolas Villaraga Ortiz
 (foto)
 (biografía)
 (rol)
